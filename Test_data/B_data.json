@@ -3,8 +3,13 @@
           {
     "name":  "nithin",
     "email": "ggwp",
+<<<<<<< HEAD
     "phone": "293044054949",
     "address": "2B,Baker street",
+=======
+    "phone": "293454949",
+    "address": "221221B,Baker street",
+>>>>>>> 7ce44bfabd0e4b54f0cce2fc997a6ff7f5a529ac
     "gender": "male",
     "country": "japan",
     "color": "blue",
